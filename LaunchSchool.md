@@ -1,3 +1,5 @@
+# [LaunchSchool](https://launchschool.com/lessons/94d64cfe/assignments)
+## LS95 Orientation
 ||Topic|Status|
 |---|---|---|
 |1|[Welcome](https://launchschool.com/lessons/94d64cfe/assignments/c5153187)|completed|
@@ -6,7 +8,7 @@
 |4|[Notification Settings](https://launchschool.com/lessons/94d64cfe/assignments/d444fd91)|completed|
 |5|[Read: Pages from the Website](https://launchschool.com/lessons/94d64cfe/assignments/1805e591)|completed|
 |6|[What is Software Development?](https://launchschool.com/lessons/94d64cfe/assignments/a0bb6f0a)|completed|
-|7|[How to launch a career as a Software Deveennloper](https://launchschool.com/lessons/94d64cfe/assignments/1426f1d5)|completed|
+|7|[How to launch a career as a Software Developer](https://launchschool.com/lessons/94d64cfe/assignments/1426f1d5)|completed|
 |8|[What language should I learn?](https://launchschool.com/lessons/94d64cfe/assignments/47b796d8)|Not completed|
 |9|Our Learning Goals|Not completed|
 |10|Mastery Based Learning|Not completed|
