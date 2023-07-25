@@ -1,1 +1,1 @@
-Welcome to the my-projects-repo wiki!
+Welcome to my courses wiki!
