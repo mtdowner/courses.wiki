@@ -3,106 +3,113 @@
 Overview
 This is where it all begins! A hands-on introduction to all of the essential tools you'll need to build real, working websites. You'll learn what web developers actually do – the foundations you'll need for later courses.
 
-[Introduction](https://www.theodinproject.com/paths/foundations/courses/foundations#introduction)
-[How This Course Will Work](https://www.theodinproject.com/lessons/foundations-how-this-course-will-work)
+- [ ] [Introduction](https://www.theodinproject.com/paths/foundations/courses/foundations#introduction)
+- [ ] [How This Course Will Work](https://www.theodinproject.com/lessons/foundations-how-this-course-will-work)
+
+- [ ] [Introduction to Web Development](https://www.theodinproject.com/lessons/foundations-introduction-to-web-development)
+
+- [ ] [Motivation and Mindset](https://www.theodinproject.com/lessons/foundations-motivation-and-mindset)
  
-[Introduction to Web Development](https://www.theodinproject.com/lessons/foundations-introduction-to-web-development)
+- [ ] [Asking For Help](https://www.theodinproject.com/lessons/foundations-asking-for-help)
  
-[Motivation and Mindset](https://www.theodinproject.com/lessons/foundations-motivation-and-mindset)
+- [ ] [Join the Odin Community](https://www.theodinproject.com/lessons/foundations-join-the-odin-community)
  
-[Asking For Help](https://www.theodinproject.com/lessons/foundations-asking-for-help)
+- [ ] [Prerequisites](https://www.theodinproject.com/paths/foundations/courses/foundations#prerequisites)
+
+- [ ] [Computer Basics](https://www.theodinproject.com/lessons/foundations-computer-basics)
  
-[Join the Odin Community](https://www.theodinproject.com/lessons/foundations-join-the-odin-community)
+- [ ] [How Does the Web Work?](https://www.theodinproject.com/lessons/foundations-how-does-the-web-work)
  
-[Prerequisites](https://www.theodinproject.com/paths/foundations/courses/foundations#prerequisites)
-[Computer Basics](https://www.theodinproject.com/lessons/foundations-computer-basics)
+- [ ] [Installation Overview](https://www.theodinproject.com/lessons/foundations-installation-overview)
  
-[How Does the Web Work?](https://www.theodinproject.com/lessons/foundations-how-does-the-web-work)
+- [ ] [Installations](https://www.theodinproject.com/lessons/foundations-installations)
  
-[Installation Overview](https://www.theodinproject.com/lessons/foundations-installation-overview)
+- [ ] [Text Editors](https://www.theodinproject.com/lessons/foundations-text-editors)
  
-[Installations](https://www.theodinproject.com/lessons/foundations-installations)
+- [ ] [Command Line Basics](https://www.theodinproject.com/lessons/foundations-command-line-basics)
  
-[Text Editors](https://www.theodinproject.com/lessons/foundations-text-editors)
+- [ ] [Setting up Git](https://www.theodinproject.com/lessons/foundations-setting-up-git)
  
-[Command Line Basics](https://www.theodinproject.com/lessons/foundations-command-line-basics)
+- [ ] [Git Basics](https://www.theodinproject.com/paths/foundations/courses/foundations#git-basics)
+
+- [ ] [Introduction to Git](https://www.theodinproject.com/lessons/foundations-introduction-to-git)
  
-[Setting up Git](https://www.theodinproject.com/lessons/foundations-setting-up-git)
+- [ ] [Git Basics](https://www.theodinproject.com/lessons/foundations-git-basics)
  
-[Git Basics](https://www.theodinproject.com/paths/foundations/courses/foundations#git-basics)
-[Introduction to Git](https://www.theodinproject.com/lessons/foundations-introduction-to-git)
+- [ ] [HTML Foundations](https://www.theodinproject.com/paths/foundations/courses/foundations#html-foundations)
+
+- [ ] [Introduction to HTML and CSS](https://www.theodinproject.com/lessons/foundations-introduction-to-html-and-css)
  
-[Git Basics](https://www.theodinproject.com/lessons/foundations-git-basics)
+- [ ] [Elements and Tags](https://www.theodinproject.com/lessons/foundations-elements-and-tags)
  
-[HTML Foundations](https://www.theodinproject.com/paths/foundations/courses/foundations#html-foundations)
-[Introduction to HTML and CSS](https://www.theodinproject.com/lessons/foundations-introduction-to-html-and-css)
+- [ ] [HTML Boilerplate](https://www.theodinproject.com/lessons/foundations-html-boilerplate)
  
-[Elements and Tags](https://www.theodinproject.com/lessons/foundations-elements-and-tags)
+- [ ] [Working with Text](https://www.theodinproject.com/lessons/foundations-working-with-text)
  
-[HTML Boilerplate](https://www.theodinproject.com/lessons/foundations-html-boilerplate)
+- [ ] [Lists](https://www.theodinproject.com/lessons/foundations-lists)
  
-[Working with Text](https://www.theodinproject.com/lessons/foundations-working-with-text)
+- [ ] [Links and Images](https://www.theodinproject.com/lessons/foundations-links-and-images)
  
-[Lists](https://www.theodinproject.com/lessons/foundations-lists)
+- [ ] [Commit Messages](https://www.theodinproject.com/lessons/foundations-commit-messages)
  
-[Links and Images](https://www.theodinproject.com/lessons/foundations-links-and-images)
+- [ ] [Project: Recipes](https://www.theodinproject.com/lessons/foundations-recipes)
  
-[Commit Messages](https://www.theodinproject.com/lessons/foundations-commit-messages)
+- [ ] [CSS Foundations](https://www.theodinproject.com/paths/foundations/courses/foundations#css-foundations)
+
+- [ ] [Intro to CSS](https://www.theodinproject.com/lessons/foundations-intro-to-css)
  
-[Project: Recipes](https://www.theodinproject.com/lessons/foundations-recipes)
+- [ ] [The Cascade](https://www.theodinproject.com/lessons/foundations-the-cascade)
  
-[CSS Foundations](https://www.theodinproject.com/paths/foundations/courses/foundations#css-foundations)
-[Intro to CSS](https://www.theodinproject.com/lessons/foundations-intro-to-css)
+- [ ] [Inspecting HTML and CSS](https://www.theodinproject.com/lessons/foundations-inspecting-html-and-css)
  
-[The Cascade](https://www.theodinproject.com/lessons/foundations-the-cascade)
+- [ ] [The Box Model](https://www.theodinproject.com/lessons/foundations-the-box-model)
  
-[Inspecting HTML and CSS](https://www.theodinproject.com/lessons/foundations-inspecting-html-and-css)
+- [ ] [Block and Inline](https://www.theodinproject.com/lessons/foundations-block-and-inline)
  
-[The Box Model](https://www.theodinproject.com/lessons/foundations-the-box-model)
+- [ ] [Flexbox](https://www.theodinproject.com/paths/foundations/courses/foundations#flexbox)
+
+- [ ] [Introduction to Flexbox](https://www.theodinproject.com/lessons/foundations-introduction-to-flexbox)
  
-[Block and Inline](https://www.theodinproject.com/lessons/foundations-block-and-inline)
+- [ ] [Growing and Shrinking](https://www.theodinproject.com/lessons/foundations-growing-and-shrinking)
  
-[Flexbox](https://www.theodinproject.com/paths/foundations/courses/foundations#flexbox)
-[Introduction to Flexbox](https://www.theodinproject.com/lessons/foundations-introduction-to-flexbox)
+- [ ] [Axes](https://www.theodinproject.com/lessons/foundations-axes)
  
-[Growing and Shrinking](https://www.theodinproject.com/lessons/foundations-growing-and-shrinking)
+- [ ] [Alignment](https://www.theodinproject.com/lessons/foundations-alignment)
  
-[Axes](https://www.theodinproject.com/lessons/foundations-axes)
+- [ ] [Project: Landing Page](https://www.theodinproject.com/lessons/foundations-landing-page)
  
-[Alignment](https://www.theodinproject.com/lessons/foundations-alignment)
+- [ ] [JavaScript Basics](https://www.theodinproject.com/paths/foundations/courses/foundations#javascript-basics)
+
+- [ ] [Fundamentals Part 1](https://www.theodinproject.com/lessons/foundations-fundamentals-part-1)
  
-[Project: Landing Page](https://www.theodinproject.com/lessons/foundations-landing-page)
+- [ ] [Fundamentals Part 2](https://www.theodinproject.com/lessons/foundations-fundamentals-part-2)
  
-[JavaScript Basics](https://www.theodinproject.com/paths/foundations/courses/foundations#javascript-basics)
-[Fundamentals Part 1](https://www.theodinproject.com/lessons/foundations-fundamentals-part-1)
+- [ ] [JavaScript Developer Tools](https://www.theodinproject.com/lessons/foundations-javascript-developer-tools)
  
-[Fundamentals Part 2](https://www.theodinproject.com/lessons/foundations-fundamentals-part-2)
+- [ ] [Fundamentals Part 3](https://www.theodinproject.com/lessons/foundations-fundamentals-part-3)
  
-[JavaScript Developer Tools](https://www.theodinproject.com/lessons/foundations-javascript-developer-tools)
+- [ ] [Problem Solving](https://www.theodinproject.com/lessons/foundations-problem-solving)
  
-[Fundamentals Part 3](https://www.theodinproject.com/lessons/foundations-fundamentals-part-3)
+- [ ] [Understanding Errors](https://www.theodinproject.com/lessons/foundations-understanding-errors)
  
-[Problem Solving](https://www.theodinproject.com/lessons/foundations-problem-solving)
+- [ ] [Project: Rock Paper Scissors](https://www.theodinproject.com/lessons/foundations-rock-paper-scissors)
  
-[Understanding Errors](https://www.theodinproject.com/lessons/foundations-understanding-errors)
+- [ ] [Clean Code](https://www.theodinproject.com/lessons/foundations-clean-code)
  
-[Project: Rock Paper Scissors](https://www.theodinproject.com/lessons/foundations-rock-paper-scissors)
+- [ ] [Installing Node.js](https://www.theodinproject.com/lessons/foundations-installing-node-js)
  
-[Clean Code](https://www.theodinproject.com/lessons/foundations-clean-code)
+- [ ] [Fundamentals Part 4](https://www.theodinproject.com/lessons/foundations-fundamentals-part-4)
  
-[Installing Node.js](https://www.theodinproject.com/lessons/foundations-installing-node-js)
+- [ ] [DOM Manipulation and Events](https://www.theodinproject.com/lessons/foundations-dom-manipulation-and-events)
  
-[Fundamentals Part 4](https://www.theodinproject.com/lessons/foundations-fundamentals-part-4)
+- [ ] [Revisiting Rock Paper Scissors](https://www.theodinproject.com/lessons/foundations-revisiting-rock-paper-scissors)
  
-[DOM Manipulation and Events](https://www.theodinproject.com/lessons/foundations-dom-manipulation-and-events)
+- [ ] [Project: Etch-a-Sketch](https://www.theodinproject.com/lessons/foundations-etch-a-sketch)
  
-[Revisiting Rock Paper Scissors](https://www.theodinproject.com/lessons/foundations-revisiting-rock-paper-scissors)
+- [ ] [Fundamentals Part 5](https://www.theodinproject.com/lessons/foundations-fundamentals-part-5)
  
-[Project: Etch-a-Sketch](https://www.theodinproject.com/lessons/foundations-etch-a-sketch)
+- [ ] [Project: Calculator](https://www.theodinproject.com/lessons/foundations-calculator)
  
-[Fundamentals Part 5](https://www.theodinproject.com/lessons/foundations-fundamentals-part-5)
- 
-[Project: Calculator](https://www.theodinproject.com/lessons/foundations-calculator)
- 
-[Conclusion](https://www.theodinproject.com/paths/foundations/courses/foundations#conclusion)
-[Choose Your Path Forward](https://www.theodinproject.com/lessons/foundations-choose-your-path-forward)
+- [ ] [Conclusion](https://www.theodinproject.com/paths/foundations/courses/foundations#conclusion)
+
+- [ ] [Choose Your Path Forward](https://www.theodinproject.com/lessons/foundations-choose-your-path-forward)
