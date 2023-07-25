@@ -3,7 +3,7 @@
 Overview
 This is where it all begins! A hands-on introduction to all of the essential tools you'll need to build real, working websites. You'll learn what web developers actually do – the foundations you'll need for later courses.
 
-- [ ] [Introduction](https://www.theodinproject.com/paths/foundations/courses/foundations#introduction)
+## [Introduction](https://www.theodinproject.com/paths/foundations/courses/foundations#introduction)
 - [ ] [How This Course Will Work](https://www.theodinproject.com/lessons/foundations-how-this-course-will-work)
 
 - [ ] [Introduction to Web Development](https://www.theodinproject.com/lessons/foundations-introduction-to-web-development)
@@ -14,7 +14,7 @@ This is where it all begins! A hands-on introduction to all of the essential too
  
 - [ ] [Join the Odin Community](https://www.theodinproject.com/lessons/foundations-join-the-odin-community)
  
-- [ ] [Prerequisites](https://www.theodinproject.com/paths/foundations/courses/foundations#prerequisites)
+## [Prerequisites](https://www.theodinproject.com/paths/foundations/courses/foundations#prerequisites)
 
 - [ ] [Computer Basics](https://www.theodinproject.com/lessons/foundations-computer-basics)
  
@@ -36,7 +36,7 @@ This is where it all begins! A hands-on introduction to all of the essential too
  
 - [ ] [Git Basics](https://www.theodinproject.com/lessons/foundations-git-basics)
  
-- [ ] [HTML Foundations](https://www.theodinproject.com/paths/foundations/courses/foundations#html-foundations)
+## [HTML Foundations](https://www.theodinproject.com/paths/foundations/courses/foundations#html-foundations)
 
 - [ ] [Introduction to HTML and CSS](https://www.theodinproject.com/lessons/foundations-introduction-to-html-and-css)
  
@@ -54,7 +54,7 @@ This is where it all begins! A hands-on introduction to all of the essential too
  
 - [ ] [Project: Recipes](https://www.theodinproject.com/lessons/foundations-recipes)
  
-- [ ] [CSS Foundations](https://www.theodinproject.com/paths/foundations/courses/foundations#css-foundations)
+## [CSS Foundations](https://www.theodinproject.com/paths/foundations/courses/foundations#css-foundations)
 
 - [ ] [Intro to CSS](https://www.theodinproject.com/lessons/foundations-intro-to-css)
  
@@ -66,7 +66,7 @@ This is where it all begins! A hands-on introduction to all of the essential too
  
 - [ ] [Block and Inline](https://www.theodinproject.com/lessons/foundations-block-and-inline)
  
-- [ ] [Flexbox](https://www.theodinproject.com/paths/foundations/courses/foundations#flexbox)
+## [Flexbox](https://www.theodinproject.com/paths/foundations/courses/foundations#flexbox)
 
 - [ ] [Introduction to Flexbox](https://www.theodinproject.com/lessons/foundations-introduction-to-flexbox)
  
@@ -78,7 +78,7 @@ This is where it all begins! A hands-on introduction to all of the essential too
  
 - [ ] [Project: Landing Page](https://www.theodinproject.com/lessons/foundations-landing-page)
  
-- [ ] [JavaScript Basics](https://www.theodinproject.com/paths/foundations/courses/foundations#javascript-basics)
+## [JavaScript Basics](https://www.theodinproject.com/paths/foundations/courses/foundations#javascript-basics)
 
 - [ ] [Fundamentals Part 1](https://www.theodinproject.com/lessons/foundations-fundamentals-part-1)
  
@@ -109,7 +109,13 @@ This is where it all begins! A hands-on introduction to all of the essential too
 - [ ] [Fundamentals Part 5](https://www.theodinproject.com/lessons/foundations-fundamentals-part-5)
  
 - [ ] [Project: Calculator](https://www.theodinproject.com/lessons/foundations-calculator)
+
+## The Backend
+
+- [ ]
+
+- [ ]
  
-- [ ] [Conclusion](https://www.theodinproject.com/paths/foundations/courses/foundations#conclusion)
+## [Conclusion](https://www.theodinproject.com/paths/foundations/courses/foundations#conclusion)
 
 - [ ] [Choose Your Path Forward](https://www.theodinproject.com/lessons/foundations-choose-your-path-forward)
